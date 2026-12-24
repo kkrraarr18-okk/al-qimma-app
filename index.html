@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شركة القمة لتجارة الحديد والصناعات الإنشائية</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-2: #162032;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #f59e0b;
+      --accent-dark: #b45309;
+      --green: #16a34a;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding-bottom: 48px;
+    }
+    .splash {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at top, #1e293b, #0f172a 70%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      z-index: 999;
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+    .splash.hide { opacity: 0; visibility: hidden; }
+    .logo-box {
+      width: 92px;
+      height: 92px;
+      border-radius: 24px;
+      background: var(--card);
+      border: 2px solid var(--accent);
+      display: grid;
+      place-items: center;
+      font-size: 46px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    header {
+      background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 22px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: var(--card); border: 1.5px solid var(--accent);
+      display: grid; place-items: center; font-size: 24px; font-weight: 700; color: var(--accent);
+    }
+    h1 { font-size: 1.15rem; }
+    .sub { color: var(--accent); font-size: 0.9rem; font-weight: 700; }
+    .addr { color: var(--muted); font-size: 0.85rem; margin-top: 6px; }
+    .btn {
+      border: none; border-radius: 10px; padding: 10px 16px;
+      font-weight: 700; cursor: pointer; text-decoration: none;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-size: 0.95rem;
+    }
+    .btn-wa { background: var(--green); color: #fff; }
+    .btn-accent { background: var(--accent); color: #0f172a; }
+    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    section { margin-top: 24px; }
+    h2 { font-size: 1.1rem; margin-bottom: 12px; color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .card h3 { font-size: 1rem; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 0.9rem; margin-bottom: 12px; }
+    .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    label { display: block; font-size: 0.9rem; color: var(--muted); margin-top: 10px; margin-bottom: 4px; }
+    input, select {
+      width: 100%; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--card-2); color: var(--text);
+      font-size: 0.95rem;
+    }
+    .result {
+      margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.35);
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-block; margin-top: 10px; padding: 6px 12px;
+      border-radius: 999px; background: rgba(22, 163, 74, 0.18); color: #86efac;
+      font-size: 0.85rem; font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="splash" id="splash">
+    <div class="logo-box">ق</div>
+    <div style="font-weight:700;font-size:1.2rem;">شركة القمة</div>
+    <div style="color:#cbd5e1;font-size:0.9rem;">وكيل معتمد لأغلب معامل الشيش بالعراق</div>
+  </div>
+
+  <header>
+    <div class="wrap">
+      <div class="top-bar">
+        <div class="brand">
+          <div class="brand-mark">ق</div>
+          <div>
+            <h1>شركة القمة لتجارة الحديد والصناعات الإنشائية</h1>
+            <div class="sub">وكيل معتمد لأغلب معامل الشيش بالعراق</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-accent" id="installBtn" style="display:none;">تثبيت التطبيق</button>
+          <a class="btn btn-wa" href="https://wa.me/9647733886113" target="_blank" rel="noopener">واتساب 07733886113</a>
+        </div>
+      </div>
+      <div class="addr">البصرة — صناعية حمدان، شارع الوكلاء • <span class="badge">توصيل مجاني داخل البصرة</span></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>الكتالوج والمواد الإنشائية</h2>
+      <div class="grid" id="catalog"></div>
+    </section>
+
+    <section>
+      <h2>الحاسبات الهندسية السريعة</h2>
+      <div class="calc-grid">
+        <div class="card">
+          <h3>حاسبة وزن شيش التسليح</h3>
+          <label for="barDiameter">قطر الشيش (ملم)</label>
+          <select id="barDiameter">
+            <option value="10">10 ملم</option>
+            <option value="12" selected>12 ملم</option>
+            <option value="16">16 ملم</option>
+            <option value="20">20 ملم</option>
+            <option value="25">25 ملم</option>
+          </select>
+          <label for="barLength">الطول الكلي (متر)</label>
+          <input type="number" id="barLength" value="120" min="1" step="any" />
+          <div class="result" id="rebarResult">الوزن التقريبي: -- كغم</div>
+          <button class="btn btn-wa" style="width:100%;margin-top:10px;" onclick="sendRebarWA()">إرسال الطلب عبر واتساب</button>
+        </div>
+
+        <div class="card">
+          <h3>حاسبة ألواح الكيربي</h3>
+          <label for="roofArea">المساحة المطلوبة (م²)</label>
+          <input type="number" id="roofArea" value="100" min="1" step="any" />
+          <label for="sheetCover">عرض التغطية الفعال للوح (متر)</label>
+          <input type="number" id="sheetCover" value="1.0" min="0.5" max="1.5" step="0.05" />
+          <div class="result" id="kirbyResult">عدد الألواح التقريبي: -- لوح</div>
+          <button class="btn btn-wa" style="width:100%;margin-top:10px;" onclick="sendKirbyWA()">إرسال طلب الكيربي عبر واتساب</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const WA_PHONE = '9647733886113';
+    const items = [
+      { name: 'شيش التسليح (ألفا ستيل ومعامل معتمدة)', desc: 'كافة القياسات والدفعات مع توصيل مجاني داخل البصرة.' },
+      { name: 'مقاطع حديد (زوايا، U، مربعة، مستطيلة، دائرية)', desc: 'مقاطع إنشائية وHp / IP وهياكل مغلفنة للورش والمشاريع.' },
+      { name: 'ألواح كيربي وسقوف جاهزة', desc: 'سماكات وألوان متعددة مع إمكانية احتساب المساحة.' },
+      { name: 'مقاطع ألمنيوم للأبواب والشبابيك', desc: 'قطاعات متينة تناسب الأعمال السكنية والتجارية.' },
+      { name: 'طابوق أحمر وبلوك ثرمستون', desc: 'تجهيز مباشر للمواقع في البصرة وأبو الخصيب.' }
+    ];
+
+    const catalogEl = document.getElementById('catalog');
+    items.forEach((it) => {
+      const div = document.createElement('div');
+      div.className = 'card';
+      const msg = encodeURIComponent(`مرحباً شركة القمة، أرغب بالاستفسار عن: ${it.name} (توصيل مجاني داخل البصرة).`);
+      div.innerHTML = `<h3>${it.name}</h3><p>${it.desc}</p><a class="btn btn-outline" href="https://wa.me/${WA_PHONE}?text=${msg}" target="_blank" rel="noopener">اطلب عبر واتساب</a>`;
+      catalogEl.appendChild(div);
+    });
+
+    function calcRebar() {
+      const d = parseFloat(document.getElementById('barDiameter').value) || 0;
+      const len = parseFloat(document.getElementById('barLength').value) || 0;
+      const weightPerMeter = (d * d) / 162.2;
+      const total = weightPerMeter * len;
+      document.getElementById('rebarResult').textContent =
+        `الوزن التقريبي: ${total.toFixed(2)} كغم (${(total / 1000).toFixed(3)} طن)`;
+      return { d, len, total };
+    }
+
+    function calcKirby() {
+      const area = parseFloat(document.getElementById('roofArea').value) || 0;
+      const cover = parseFloat(document.getElementById('sheetCover').value) || 1;
+      const sheets = Math.ceil(area / cover);
+      document.getElementById('kirbyResult').textContent = `عدد الألواح التقريبي: ${sheets} لوح`;
+      return { area, sheets };
+    }
+
+    function sendRebarWA() {
+      const r = calcRebar();
+      const msg = encodeURIComponent(`طلب شيش تسليح - شركة القمة:\nالقطر: ${r.d} ملم\nالطول: ${r.len} م\nالوزن التقريبي: ${r.total.toFixed(2)} كغم`);
+      window.open(`https://wa.me/${WA_PHONE}?text=${msg}`, '_blank', 'noopener');
+    }
+
+    function sendKirbyWA() {
+      const k = calcKirby();
+      const msg = encodeURIComponent(`طلب كيربي - شركة القمة:\nالمساحة: ${k.area} م²\nعدد الألواح التقريبي: ${k.sheets} لوح`);
+      window.open(`https://wa.me/${WA_PHONE}?text=${msg}`, '_blank', 'noopener');
+    }
+
+    ['barDiameter', 'barLength'].forEach((id) => document.getElementById(id).addEventListener('input', calcRebar));
+    ['roofArea', 'sheetCover'].forEach((id) => document.getElementById(id).addEventListener('input', calcKirby));
+    calcRebar();
+    calcKirby();
+
+    let deferredPrompt;
+    const installBtn = document.getElementById('installBtn');
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      installBtn.style.display = 'inline-flex';
+    });
+    installBtn.addEventListener('click', async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      installBtn.style.display = 'none';
+    });
+
+    window.addEventListener('load', () => {
+      setTimeout(() => document.getElementById('splash').classList.add('hide'), 650);
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
+    });
+  </script>
+</body>
+</html>
