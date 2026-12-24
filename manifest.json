@@ -1,0 +1,21 @@
+{
+  "name": "شركة القمة لتجارة الحديد والصناعات الإنشائية",
+  "short_name": "القمة",
+  "description": "وكيل معتمد لأغلب معامل الشيش بالعراق — البصرة، صناعية حمدان، شارع الوكلاء. حاسبات وزن وكيربي وطلبات واتساب.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
